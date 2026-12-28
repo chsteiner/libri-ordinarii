@@ -7,7 +7,7 @@
   {"name": "area:data", "color": "1d76db", "description": "Die abgeleitete Schicht und die Vermerke"},
   {"name": "area:pipeline", "color": "0052cc", "description": "Skripte, Ableitung, Prüfung"},
   {"name": "area:docs", "color": "5319e7", "description": "Die Wissensbasis unter docs/"},
-  {"name": "area:agents", "color": "c5def5", "description": "AGENTS.md, CLAUDE.md, Playbooks, Labels"},
+  {"name": "area:agents", "color": "c5def5", "description": "AGENTS.md, Playbooks, Labels"},
   {"name": "area:orga", "color": "bfdadc", "description": "Repositorium, Lizenz, Veröffentlichung, Kontakt"},
   {"name": "effort:small", "color": "c2e0c6", "description": "Eine Stunde oder weniger"},
   {"name": "effort:medium", "color": "fef2c0", "description": "Ein halber Tag"},

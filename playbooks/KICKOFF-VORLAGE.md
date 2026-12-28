@@ -17,7 +17,7 @@ nötig gemacht hat.
 ### 1. Autorisierung (immer, wörtlich)
 
 Was diese Session darf, und was auch sie nicht darf. Die Freigabe übersteuert
-die Regel »kein Push ohne Freigabe« aus `CLAUDE.md` für den genannten Umfang
+die Regel »kein Push ohne Freigabe« aus `AGENTS.md` für den genannten Umfang
 und nur für ihn: Commits und Pushes auf `claude/*`-Branches, PRs erstellen.
 `main` bleibt tabu.
 

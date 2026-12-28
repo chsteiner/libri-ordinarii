@@ -199,7 +199,7 @@ def main():
 
     # corpus-stats.md
     # Das Messdatum gehoert in die Datei: eine Zahl ist am Tag ihrer Messung
-    # richtig (CLAUDE.md, Regel 5). Die Quelle relativ zum Elternordner, damit
+    # richtig (AGENTS.md, Fallstrick 5). Die Quelle relativ zum Elternordner, damit
     # kein Pfad eines einzelnen Arbeitsplatzes in das Repositorium wandert.
     try:
         quelle = "../" + tei_dir.resolve().relative_to(HIER.parent).as_posix()

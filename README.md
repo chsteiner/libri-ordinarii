@@ -32,7 +32,7 @@ liest [`AGENTS.md`](AGENTS.md) (die Einstiegskarte für jede Session) und
 
 | Pfad | Inhalt | Wer ändert es |
 |---|---|---|
-| `AGENTS.md`, `CLAUDE.md` | Einstiegskarte und Fallstricke für Agenten | Christian |
+| `AGENTS.md` | Einstiegskarte und Fallstricke für Agenten | Christian |
 | `docs/` | die Wissensbasis, Einstieg über `docs/INDEX.md` | Christian, Agenten mit Vermerk |
 | `derived/` | die abgeleitete Schicht, bei jedem Lauf neu erzeugt; die JSONL (145 MB) liegt nicht im Repositorium, `ableiten.py` erzeugt sie | niemand von Hand |
 | `scripts/` | Ableitung und Prüfung, deterministisch, ohne Modell | Agenten, mit Review |

@@ -3,7 +3,7 @@
 Die roten Zeilen dieses Repositoriums, chronologisch, neue Einträge unten. Was
 hierher gehört: ein eigener Fehler, dessen Fehlermodus schon eine dokumentierte
 Lehre hat, mit Datum, was passiert ist, und welche Lehre nicht gegriffen hat,
-samt Fundstelle. Die Lehren stehen in `AGENTS.md`, `CLAUDE.md`, den ADRs und
+samt Fundstelle. Die Lehren stehen in `AGENTS.md`, den ADRs und
 dem Betriebsvertrag; was dort noch nicht steht, ist beim ersten Mal kein
 roter Fall, sondern ein Grund, es dort einzutragen.
 

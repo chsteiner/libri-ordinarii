@@ -46,9 +46,9 @@ Wer eine braucht, misst sie dort und nennt die Konvention dazu.
 | [DECISIONS.md](DECISIONS.md) | Genese: warum es so ist | wer etwas ändern will |
 | [OFFENE-FRAGEN.md](OFFENE-FRAGEN.md) | Genese: was ungeklärt blieb | wer über etwas stolpert |
 | [MASCHINELLE-EDITORIK.md](MASCHINELLE-EDITORIK.md) | Prüfung: der Vermerk | jeder Agent, der einen Vorschlag zur Quelle macht |
-| [`../AGENTS.md`](../AGENTS.md), [`../CLAUDE.md`](../CLAUDE.md) | Agent-Sozialisierung | jede Session |
+| [`../AGENTS.md`](../AGENTS.md) | Agent-Sozialisierung | jede Session |
 | [`../journal.md`](../journal.md), [`../fehlerjournal.md`](../fehlerjournal.md) | die zwei Gedächtnisse | jede Session am Anfang und am Ende |
 
-Das sind acht Dokumente und zwei Journale. Was hier fehlt, fehlt, weil das
+Das sind sieben Dokumente und zwei Journale. Was hier fehlt, fehlt, weil das
 Projekt es noch nicht braucht: kein `DESIGN.md`, solange es keine Oberfläche
 gibt, kein `PIPELINE.md`, solange die Pipeline zwei Skripte sind.
